@@ -4,6 +4,8 @@
 
 *Animated pixel-art block-world theme for the Google Antigravity desktop app: five scenes, picked at random each time you open it.*
 
+<sub>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</sub>
+
 ![主世界](docs/images/overworld.png)
 
 | 场景 | 预览 |
