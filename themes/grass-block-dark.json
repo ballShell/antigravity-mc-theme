@@ -1,0 +1,52 @@
+{
+  "id": "grass-block-dark",
+  "label": "草方块",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1a1c21",
+    "foreground": "#e8ebf1",
+    "primary": "#23852a",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#cdeecb",
+    "sidebar": "#141824",
+    "card": "#22252d",
+    "homeGlow": "#9fb4e02e",
+    "border": "#c4d4f026",
+    "cardBorder": "#c4d4f033",
+    "link": "#8fc4ff",
+    "success": "#86d987",
+    "warning": "#f5cd6b",
+    "error": "#ff9c91",
+    // 强对比度开启时使用
+    "sidebarStrong": "#131722",
+    "cardStrong": "#23262e",
+    "borderStrong": "#c4d4f061",
+    "cardBorderStrong": "#c4d4f070"
+  },
+  // 壁纸和场景配色由 sidecars/sky/world.py 更新；这里是主世界的配色
+  "wallpapers": {
+    "home": { "src": "assets/home-dark.svg" },
+    "chat": { "src": "assets/chat-dark.svg" }
+  },
+  // 颜色取自矿石：红石、绿宝石、青金石、金、紫水晶、钻石
+  "syntax": {
+    "comment": "#939baa",
+    "punctuation": "#a9b0bd",
+    "operator": "#a9b0bd",
+    "keyword": "#ff8f84",
+    "tag": "#ff8f84",
+    "string": "#8fd67b",
+    "attrValue": "#8fd67b",
+    "regex": "#8fd67b",
+    "function": "#8fc4ff",
+    "builtin": "#8fc4ff",
+    "number": "#f5cd6b",
+    "constant": "#f5cd6b",
+    "className": "#cda6ff",
+    "attrName": "#cda6ff",
+    "property": "#7fdde0",
+    "variable": "#e8ebf1",
+    "inserted": "#86d987",
+    "deleted": "#ff9c91"
+  }
+}

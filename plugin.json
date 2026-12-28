@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "grass-block",
+  "displayName": "草方块主题",
+  "version": "2.2.0",
+  "description": "每次打开随机进入一个 Minecraft 场景：主世界、下界、末地、溶洞或远古城市，侧边栏、卡片和代码高亮跟着换色。主世界的天空跟随北京时间。",
+  "logo": "assets/logo.png",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "minecraft",
+    "pixel-art",
+    "wallpaper",
+    "animated"
+  ],
+  "repository": "https://github.com/ballShell/antigravity-mc-theme"
+}

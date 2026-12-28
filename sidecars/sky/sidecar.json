@@ -1,0 +1,7 @@
+{
+  "command": "python3",
+  "args": ["world.py"],
+  "restart_policy": "always",
+  "display_name": "方块世界",
+  "description": "每次打开 Antigravity 随机换一个 Minecraft 场景和对应配色；主世界的天空跟随北京时间。不联网，只写本主题自己的文件夹。"
+}
